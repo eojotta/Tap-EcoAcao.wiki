@@ -30,18 +30,15 @@
 # 1. Índice
 
 * <a href="https://github.com/eojotta/Tap-EcoAcao/wiki/Termo-de-Abertura-do-Projeto-%E2%80%93-EcoA%C3%A7%C3%A3o#2-objetivo-smart">Objetivo SMART</a>
-
-* Patrocinador
-* Premissas e Restrições
+*<a href="">Patrocinador</a>
+*<a href="">Premissas e Restrições</a>
 * <a href="https://github.com/eojotta/Tap-EcoAcao/wiki/Termo-de-Abertura-do-Projeto-%E2%80%93-EcoA%C3%A7%C3%A3o#5-entreg%C3%A1veis">Entregáveis</a>
-* Marcos
-* Escopo Técnico e Limites
-* Banco de Dados
-* Partes Interessadas ( Stakeholders )
-* Riscos do Projeto
-* Planejamento Financeiro
-
-
+*<a href=""> Marcos</a>
+*<a href="">Escopo Técnico e Limites</a>
+*<a href="">Banco de Dados</a>
+*<a href="">Partes Interessadas ( Stakeholders )</a>
+*<a href="">Riscos do Projeto</a>
+*<a href="">Planejamento Financeiro</a>
 ***
 # 2. Objetivo SMART
 
