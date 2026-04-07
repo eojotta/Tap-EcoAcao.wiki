@@ -32,7 +32,7 @@
 * Objetivo SMART
 * Patrocinador
 * Premissas e Restrições
-* Entregáveis
+* <a href="https://github.com/eojotta/Tap-EcoAcao/wiki/Termo-de-Abertura-do-Projeto-%E2%80%93-EcoA%C3%A7%C3%A3o#5-entreg%C3%A1veis">Entregáveis</a>
 * Marcos
 * Escopo Técnico e Limites
 * Banco de Dados
