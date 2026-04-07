@@ -28,18 +28,17 @@
 
 ***
 # 1. Índice
+* Objetivo SMART
+* Patrocinador
+* Premissas e Restrições
+* Entregáveis
+* Marcos
+* Escopo Técnico e Limites
+* Banco de Dados
+* Partes Interessadas ( Stakeholders )
+* Riscos do Projeto
+* Planejamento Financeiro
 
-* <a href="https://github.com/eojotta/Tap-EcoAcao/wiki/Termo-de-Abertura-do-Projeto-%E2%80%93-EcoA%C3%A7%C3%A3o#2-objetivo-smart">Objetivo SMART</a>
-*<a href="">Patrocinador</a>
-*<a href="">Premissas e Restrições</a>
-* <a href="https://github.com/eojotta/Tap-EcoAcao/wiki/Termo-de-Abertura-do-Projeto-%E2%80%93-EcoA%C3%A7%C3%A3o#5-entreg%C3%A1veis">Entregáveis</a>
-*<a href=""> Marcos</a>
-*<a href="">Escopo Técnico e Limites</a>
-*<a href="">Banco de Dados</a>
-*<a href="">Partes Interessadas ( Stakeholders )</a>
-*<a href="">Riscos do Projeto</a>
-*<a href="">Planejamento Financeiro</a>
-***
 # 2. Objetivo SMART
 
 Desenvolver até 30 de junho de 2026 um aplicativo funcional utilizando a linguagem JAVA, integrado a um banco de dados relacional, capaz de realizar o cadastro e autenticação de usuários, gerenciar ações de voluntariado sustentável e calcular automaticamente os Créditos Verdes com base na participação dos usuários, garantindo segurança, integridade e persistência dos dados, além de alcançar ao menos 100 usuários ativos durante a fase inicial de implantação.
