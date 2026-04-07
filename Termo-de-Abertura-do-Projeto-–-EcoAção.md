@@ -29,7 +29,8 @@
 ***
 # 1. Índice
 
-* Objetivo SMART
+* <a href="https://github.com/eojotta/Tap-EcoAcao/wiki/Termo-de-Abertura-do-Projeto-%E2%80%93-EcoA%C3%A7%C3%A3o/_edit#2-objetivo-smart">Objetivo SMART</a>
+
 * Patrocinador
 * Premissas e Restrições
 * <a href="https://github.com/eojotta/Tap-EcoAcao/wiki/Termo-de-Abertura-do-Projeto-%E2%80%93-EcoA%C3%A7%C3%A3o#5-entreg%C3%A1veis">Entregáveis</a>
